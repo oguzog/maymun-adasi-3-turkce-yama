@@ -1,0 +1,20 @@
+1 ICON "ikon.ico"
+1 24 "kur.manifest"
+1 VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "041f04b0"
+  BEGIN
+   VALUE "FileDescription", "Maymun Adasi 3 Turkce yama kurulumu"
+   VALUE "ProductName", "Maymun Adasi 3 Turkce"
+   VALUE "FileVersion", "1.1"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x41f, 1200
+ END
+END

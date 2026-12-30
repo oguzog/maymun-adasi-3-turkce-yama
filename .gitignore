@@ -1,0 +1,20 @@
+# Oyun dosyaları ve paketler depoya girmez
+*.BUN
+*.bun
+*.SAN
+*.san
+*.LA0
+*.LA1
+*.LA2
+*.la0
+*.la1
+*.la2
+*.NUT
+*.nut
+*.TAB
+*.tab
+*.dat
+*.zip
+*.exe
+*.wav
+*.mp3
